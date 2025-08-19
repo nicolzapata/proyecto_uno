@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+
+footer {
+  background-color: rgba(0, 0, 255, 0.527);
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  text-align: center;
+  text-emphasis: none;
+}
